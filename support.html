@@ -1,36 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tap Timer – Support</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tap Timer – Support for iPhone and Apple Watch</title>
+<meta name="description" content="Get help with Tap Timer for iPhone and Apple Watch. Troubleshoot vibrations, missing routines, purchases, shared links and workout recording.">
+<link rel="canonical" href="https://lottermosermax.github.io/TapTimer/support.html">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:2rem;line-height:1.6;background:#fafafa;color:#222}
-h1{font-size:2rem;font-weight:600;margin-top:0}
-p,li{font-size:1rem}
-ul{margin:0 0 1em 1.2em;padding:0}
-footer{margin-top:3em;font-size:.9rem;color:#555}
-a{color:#0066cc;text-decoration:none}
-a:hover{text-decoration:underline}
+:root{--bg:#f7f9fc;--ink:#17243a;--sub:#485e73;--accent:#00665d;--rule:#d4dfe8;--note:#e0f4ee}
+@media(prefers-color-scheme:dark){:root{--bg:#101820;--ink:#f2f6fc;--sub:#b6c6d7;--accent:#70e1c7;--rule:#354656;--note:#163633}}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6vw;max-width:calc(44rem + 12vw);background:var(--bg);color:var(--ink);font:1.04rem/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+header,footer,nav{display:flex;align-items:center;gap:.6rem 1.2rem;flex-wrap:wrap}
+header{justify-content:space-between;padding:1.3rem 0;border-bottom:1px solid var(--rule)}
+header strong{display:flex;align-items:center;gap:.55rem;font-size:1.15rem;letter-spacing:-.03em}
+svg{color:var(--accent)}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[aria-current]{color:var(--ink);font-weight:650;text-decoration:none}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,3.8rem);letter-spacing:-.055em;margin:2.6rem 0 .45rem}
+h2{font-size:1.5rem;letter-spacing:-.025em;margin:2.25rem 0 .65rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .5rem}
+p{margin:.5rem 0 1rem}
+.meta,footer,nav{font-size:.92rem;color:var(--sub)}
+aside{padding:1rem 1.25rem;background:var(--note);border-inline-start:4px solid var(--accent);border-radius:.3rem .85rem .85rem .3rem;margin:1.5rem 0}
+aside p:last-child{margin-bottom:0}
+section{border-top:1px solid var(--rule);margin-top:2rem;scroll-margin-top:1rem}
+section h2{margin-top:1.65rem}
+ol,ul{padding-left:1.3rem}
+li+li{margin-top:.55rem}
+footer{padding:1.5rem 0 3rem;border-top:1px solid var(--rule);margin-top:2.5rem}
+@media print{body{padding:0;background:white;color:black}header,footer{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
-<h1>Tap Timer&nbsp;Support</h1>
-
-<p>If you need help, have found a bug, or just want to share feedback, please get in touch — we usually reply within 48&nbsp;hours.</p>
-
-<p><strong>Email:</strong> <a href="mailto:lottermoser.business@gmail.com">lottermoser.business@gmail.com</a></p>
-
-<h2>Frequently Asked Questions</h2>
-<ul>
-<li><strong>Timer won't start?</strong> Make sure Tap&nbsp;Timer is open and active on your screen and that Silent Mode is not engaged on your iPhone.</li>
-<li><strong>Hearing a sound on Apple&nbsp;Watch instead of silent haptics?</strong> Put your Watch in Silent Mode&nbsp;— swipe up for Control Center and tap the bell icon, or simply cover the display with your palm to mute.</li>
-<li><strong>Where is the Watch app?</strong> The companion app can take a few minutes to install automatically. If it hasn’t appeared, open the Watch app on your iPhone, scroll to “Available&nbsp;Apps,” and tap <em>Install</em> next to Tap&nbsp;Timer.</li>
-<li><strong>Workouts not saving to Health?</strong> Go to iPhone Settings&nbsp;&gt; Health&nbsp;&gt; Data Access&nbsp;&amp;&nbsp;Devices&nbsp;&gt; Tap&nbsp;Timer and enable all categories.</li>
-</ul>
-
-<p>If your question isn’t listed here, drop us an email — we’re happy to help.</p>
-
-<footer>&copy; 2025 Tap Timer</footer>
+<header>
+<strong><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2h6M16 12v6l4 2M25 8l2-2"/></svg>Tap Timer</strong>
+<nav aria-label="Main"><a href="./">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
+</header>
+<main>
+<h1>Tap Timer support</h1>
+<p class="meta">iPhone &amp; Apple Watch · Updated <time datetime="2026-12-14">14 December 2026</time></p>
+<p>Get help with timers, wrist taps and routines on your iPhone and Apple Watch.</p>
+<nav aria-label="Help topics"><a href="#start">Start &amp; Pro</a><a href="#watch">Watch &amp; sound</a><a href="#sync">Sync</a><a href="#sharing">Sharing</a><a href="#health">Workouts</a><a href="#contact">Email us</a></nav>
+<section id="start">
+<h2>Why won’t my timer start?</h2>
+<p>Try one of the four included routines first. Stretching, yoga, Pomodoro and meditation are free. You can also create routines and import shared ones for free. Starting your own routines or new imports in version 8.4 requires a one-time Pro purchase.</p>
+<h3>I already bought Pro</h3>
+<p>Open the Pro purchase screen on your iPhone and tap <strong>Restore Purchases</strong>. Check that you use the same Apple Account for purchases as when you bought Pro. Keep the paired devices nearby, reopen Tap Timer on your watch and try again. If access is still missing, contact us before buying again.</p>
+<h3>How do I repeat a block?</h3>
+<p>Open a block’s settings and choose how many times it should run. You can set up to 20 runs in a row, including the first one. The final countdown is part of the block’s duration. Preparation time is added before each run.</p>
+</section>
+<section id="watch">
+<h2>How do I get taps without sound?</h2>
+<ol>
+<li>On Apple Watch, press the side button to open Control Center. Tap the bell to turn on Silent Mode.</li>
+<li>Open Tap Timer on the watch and go to Settings. Try the signals for the countdown, transitions and the end of the routine. Preparation and the final countdown use the same pattern.</li>
+<li>If you cannot feel a tap, check the watch’s fit and review <strong>Sounds &amp; Haptics</strong> in Apple Watch Settings. <a href="https://support.apple.com/en-us/108368">Apple’s sound and haptics guide</a>.</li>
+</ol>
+<h3>Where is the watch app?</h3>
+<p>Open the Watch app on your paired iPhone. Under My Watch, scroll to Available Apps and tap Install next to Tap Timer. Once a routine is saved on your watch, you can start it without your iPhone nearby.</p>
+<h3>Why are the controls locked?</h3>
+<p>If Training Lock is enabled, hold the lock on the timer screen for one second to use the controls. They lock again after a few seconds or when you resume.</p>
+</section>
+<section id="sync">
+<h2>Why is a routine missing from my watch?</h2>
+<ol>
+<li>Check that the routine is on your iPhone and both devices use the same Apple Account for iCloud. Sync can take time.</li>
+<li>On Apple Watch, open Tap Timer’s settings and choose <strong>iCloud &amp; Sync</strong>. Check the status or reload missing sample routines.</li>
+<li>For direct transfer, keep the devices close together, stop any running or paused timer and choose <strong>Load from iPhone</strong> on the watch. Review the preview before confirming. You can also use <strong>Send to Apple Watch now</strong> on the iPhone.</li>
+</ol>
+<p>Direct transfer copies routines between your devices. You do not need to create a public sharing link.</p>
+</section>
+<section id="sharing">
+<h2>How do I share a routine safely?</h2>
+<aside><strong>Remove sensitive information first.</strong> Opening the sharing screen can already save a copy of the routine in Apple’s public CloudKit database. This can happen even if you close the screen without sending anything.</aside>
+<p>On your iPhone, open a routine you created and use the sharing option to create a link or QR code. Anyone who receives it can import a copy and forward it. If the cloud upload fails, the link may contain the routine itself.</p>
+<h3>Can I undo a share?</h3>
+<p>Deleting your routine does not disable a shared link. There is no automatic expiry or in-app revocation button. To request removal of a hosted copy, <a href="#contact">contact us</a> with the approximate sharing date. Please leave the link and QR code out of the first message. Previously imported copies cannot be recalled. <a href="./#sharing">How sharing works</a>.</p>
+</section>
+<section id="health">
+<h2>Why didn’t my workout appear in Health?</h2>
+<p>Check that workout recording is enabled for the routine, then start it on Apple Watch. On iPhone, open Health, tap your profile picture and select Apps under Privacy. Choose Tap Timer and check permission to write workouts. You can choose which measurements the app may read.</p>
+<p>For a timer without a workout, turn off workout recording for that routine. <a href="https://support.apple.com/en-gb/108779">Manage Health data and permissions</a>.</p>
+</section>
+<section id="contact">
+<h2>Still need help?</h2>
+<p>Email Max Lottermoser at <a href="mailto:lottermoser.business@gmail.com">lottermoser.business@gmail.com</a>. Include your device model, iOS or watchOS version, Tap Timer version, what you tried and what happened. Mention whether the issue affects a sample or a custom routine.</p>
+<p>Leave out passwords, health information and private sharing links. Crop sensitive details from screenshots. Read the <a href="./">privacy policy</a> for information about support email and deletion requests.</p>
+</section>
+</main>
+<footer><span>© 2026 Max Lottermoser</span><a href="https://apps.apple.com/app/id6743085630">App Store</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard licence</a></footer>
 </body>
 </html>
