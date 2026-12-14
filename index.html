@@ -1,73 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tap Timer – Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tap Timer – Privacy Policy for iPhone and Apple Watch</title>
+<meta name="description" content="How Tap Timer handles routines, iCloud sync, shared links, Apple Health and support requests. Learn how to manage and delete your data.">
+<link rel="canonical" href="https://lottermosermax.github.io/TapTimer/">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:2rem;line-height:1.6;background:#fafafa;color:#222}
-h1,h2{margin-top:0;font-weight:600}
-h1{font-size:2rem}
-h2{font-size:1.4rem;margin-top:2em}
-table{width:100%;border-collapse:collapse;margin-top:1em}
-th,td{border:1px solid #ccc;padding:.5em;text-align:left;vertical-align:top}
-th{background:#f0f0f0}
-ul{margin:0 0 1em 1.2em;padding:0}
-footer{margin-top:3em;font-size:.9rem;color:#555}
+:root{--bg:#f7f9fc;--ink:#17243a;--sub:#485e73;--accent:#00665d;--rule:#d4dfe8;--note:#e0f4ee}
+@media(prefers-color-scheme:dark){:root{--bg:#101820;--ink:#f2f6fc;--sub:#b6c6d7;--accent:#70e1c7;--rule:#354656;--note:#163633}}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6vw;max-width:calc(44rem + 12vw);background:var(--bg);color:var(--ink);font:1.04rem/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+header,footer,nav{display:flex;align-items:center;gap:.6rem 1.2rem;flex-wrap:wrap}
+header{justify-content:space-between;padding:1.3rem 0;border-bottom:1px solid var(--rule)}
+header strong{display:flex;align-items:center;gap:.55rem;font-size:1.15rem;letter-spacing:-.03em}
+svg{color:var(--accent)}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[aria-current]{color:var(--ink);font-weight:650;text-decoration:none}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,3.8rem);letter-spacing:-.055em;margin:2.6rem 0 .45rem}
+h2{font-size:1.5rem;letter-spacing:-.025em;margin:2.25rem 0 .65rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .5rem}
+p{margin:.5rem 0 1rem}
+.meta,footer,nav{font-size:.92rem;color:var(--sub)}
+aside{padding:1rem 1.25rem;background:var(--note);border-inline-start:4px solid var(--accent);border-radius:.3rem .85rem .85rem .3rem;margin:1.5rem 0}
+aside p:last-child{margin-bottom:0}
+section{border-top:1px solid var(--rule);margin-top:2rem;scroll-margin-top:1rem}
+section h2{margin-top:1.65rem}
+ol,ul{padding-left:1.3rem}
+li+li{margin-top:.55rem}
+footer{padding:1.5rem 0 3rem;border-top:1px solid var(--rule);margin-top:2.5rem}
+@media print{body{padding:0;background:white;color:black}header,footer{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
-<h1>Tap Timer</h1>
-<p><strong>Privacy Policy</strong><br>
-<em>Last Updated: June&nbsp;7&nbsp;2025</em></p>
-
-<h2>1. Overview</h2>
-<p>Tap Timer (“we”, “our”, “us”) respects your privacy. We do not run our own servers, sell data, or track you across apps. All information stays on your devices or in your private iCloud container, under Apple’s security and encryption.</p>
-
-<h2>2. Data We Handle</h2>
-<table>
-<thead>
-<tr><th>Category</th><th>Where It Lives</th><th>Purpose</th><th>Linked to You?</th></tr>
-</thead>
-<tbody>
-<tr><td>Interval Sets &amp; Templates</td><td>Encrypted iCloud storage</td><td>Sync across iPhone &amp; Apple Watch</td><td>No – only you can access them</td></tr>
-<tr><td>HealthKit Data (workout type, duration, calories, heart rate)</td><td>Secure enclave on device / Health app</td><td>Start &amp; record workouts with your explicit consent</td><td>No – never leaves HealthKit</td></tr>
-<tr><td>Crash Logs (optional)</td><td>Apple’s developer console</td><td>Diagnose bugs &amp; improve stability</td><td>No – Apple removes identifiers before we see them</td></tr>
-</tbody>
-</table>
-<p>We do <strong>not</strong> collect device IDs, user IDs, location data, advertising identifiers, or product‑interaction analytics.</p>
-
-<h2>3. How We Use Information</h2>
+<header>
+<strong><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2h6M16 12v6l4 2M25 8l2-2"/></svg>Tap Timer</strong>
+<nav aria-label="Main"><a href="./" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">iPhone &amp; Apple Watch · Updated <time datetime="2026-12-14">14 December 2026</time></p>
+<p>Max Lottermoser develops Tap Timer. You can use the app without a separate Tap Timer account. The app has no ads, does not sell personal data and does not track you across apps or websites.</p>
+<aside><strong>Before you open the sharing screen</strong>
+<p>Tap Timer may save a copy of your routine in Apple’s public CloudKit database as soon as the sharing screen opens, even if you never send the link. Remove personal or sensitive details from routine and block names first.</p></aside>
+<nav aria-label="Privacy topics"><a href="#sharing">Shared links</a><a href="#health">Health</a><a href="#delete">Deletion</a><a href="#contact">Privacy requests</a></nav>
+<section id="routines">
+<h2>Your routines and devices</h2>
+<p>Tap Timer stores routines on your devices so you can create, edit and run timers. This includes routine and block names, colours, order, timing, repeat counts, workout settings, reminders and completion history. When iCloud sync is available, Apple synchronises your routine data through your private iCloud database. You can also transfer routines directly between your paired iPhone and Apple Watch.</p>
+<p>The app uses local preferences to remember settings such as haptic signals and your last timer. If you allow notifications, your device can show reminders and timer alerts. A routine name may appear on the lock screen depending on your notification settings.</p>
+</section>
+<section id="sharing">
+<h2>Sharing by link or QR code</h2>
+<p>When Tap Timer prepares a link, it tries to save a separate snapshot of the routine in the public database of Apple’s CloudKit service. This lets another Tap Timer user import it. The snapshot includes the title, colour, block names, order, exercise flags, durations, preparation times, countdowns and repeat settings. It excludes HealthKit measurements, reminders and completion history.</p>
+<p>CloudKit assigns record metadata, including timestamps and references to the creator. Tap Timer uses a randomly generated record identifier in the link. The database allows public read access through CloudKit. Anyone with the link or QR code can import the routine. The identifier does not restrict access to your intended recipients. Treat shared routines as public.</p>
+<p>If the upload fails, Tap Timer can encode the routine directly in the link or QR code. Anyone who receives it can read and forward its contents. Importing creates a separate copy on the recipient’s devices.</p>
+</section>
+<section id="health">
+<h2>Apple Health and workouts</h2>
+<p>When you choose to record a workout on Apple Watch, Tap Timer requests permission to save workouts and to read heart rate, active energy, walking and running distance, cycling distance and activity summaries. Workout measurements support live feedback and workout recording. You can use timers without enabling workout recording.</p>
+<p>Tap Timer does not put HealthKit measurements in shared links or use them for advertising. Apple Health can sync data through iCloud depending on your Apple settings. Review access in Health on iPhone under your profile, Privacy, Apps, then Tap Timer. Revoking access does not erase previously saved workouts. <a href="https://support.apple.com/en-gb/108779">Manage Health data</a>.</p>
+</section>
+<section id="services">
+<h2>Purchases, diagnostics and support</h2>
+<p>Apple handles payments. Tap Timer uses Apple’s StoreKit to check and restore Pro access and can share purchase status between your paired devices. Tap Timer does not receive your payment card details.</p>
+<p>Apple provides App Store performance reports and may provide diagnostic reports, including crash logs, depending on your sharing settings. These help assess app performance and fix problems. You can review diagnostic sharing in Settings under Privacy &amp; Security, then Analytics &amp; Improvements.</p>
+<p>If you email support, your address, message and any attachments are processed through Gmail to answer your request and follow up on the issue. Please avoid sending health information, private links or credentials. This website uses GitHub Pages, which <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitor IP addresses for security</a>. These pages use no advertising or analytics scripts. See the privacy notices of <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> for their services.</p>
+</section>
+<section id="delete">
+<h2>Retention and deletion</h2>
 <ul>
-<li><strong>Core Functionality</strong> – Run timers, deliver haptic feedback, sync data via iCloud.</li>
-<li><strong>Health &amp; Fitness</strong> – If you grant permission, create and log workouts in the Health app.</li>
-<li><strong>Reliability</strong> – Review anonymized crash logs (if you opt in to “Share With App Developers” in iOS settings).</li>
+<li><strong>Personal routines.</strong> Delete a routine in Tap Timer to remove it from your library. Allow time for sync. Review iCloud storage separately. Uninstalling the app alone may leave cloud data, backups and Health records in place.</li>
+<li><strong>Shared copies.</strong> Tap Timer sets no automatic expiry for CloudKit links and has no in-app revocation control. A snapshot may remain available indefinitely unless removed separately. Deleting the original or closing the sharing screen does not revoke it. Contact support to request removal of a hosted copy. Start with the approximate sharing date. We may need the record identifier to locate it and verify your request.</li>
+<li><strong>Recipient copies.</strong> Removing a hosted record cannot erase an imported copy, a screenshot or a link that contains the routine itself. Ask recipients to delete their copies.</li>
+<li><strong>Support and diagnostics.</strong> Support messages may be retained to resolve your issue, handle follow-up questions and meet legal obligations. Contact us to request deletion. Apple controls retention of reports in its developer services.</li>
 </ul>
-
-<h2>4. Data Sharing</h2>
-<p>We share nothing with third parties, advertising networks, or analytics providers. Health data never leaves your device.</p>
-
-<h2>5. Your Controls</h2>
-<ul>
-<li><strong>Revoke Health Access</strong> – iOS &gt; Health &gt; Data Access &amp; Devices &gt; Tap Timer.</li>
-<li><strong>Delete All Data</strong> – In iOS &gt; Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage &gt; Tap Timer, or simply delete the app; iOS will offer to remove its iCloud data.</li>
-<li><strong>Crash Reports</strong> – Disable at any time in iOS &gt; Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements.</li>
-</ul>
-
-<h2>6. Children’s Privacy</h2>
-<p>We do not knowingly collect personal data from children.</p>
-
-<h2>7. Changes to This Policy</h2>
-<p>We may update this policy to reflect new features or legal requirements. Material changes will be announced in‑app and on this page. The “Last Updated” date shows the latest revision.</p>
-
-<h2>8. Contact Us</h2>
-<p>Questions or concerns? Reach us at <a href="mailto:lottermoser.business@gmail.com">lottermoser.business@gmail.com</a>. We’ll reply within 30&nbsp;days.</p>
-
-<h2>9. California Privacy Notice (CCPA)</h2>
-<p>Tap Timer does not sell personal information. Because we do not maintain user‑identifiable records, requests to access, delete, or opt out of “sale” are not applicable. Uninstalling the app removes any data under our control.</p>
-
-<blockquote><strong>Plain‑English Summary:</strong> Tap Timer records timers and (optionally) workouts, stores them privately in iCloud/Health, and never sends them anywhere else. Your data stays yours—full stop.</blockquote>
-
-<footer>&copy; 2025 Tap Timer</footer>
+</section>
+<section id="contact">
+<h2>Privacy choices and contact</h2>
+<p>Max Lottermoser is responsible for Tap Timer. Email <a href="mailto:lottermoser.business@gmail.com">lottermoser.business@gmail.com</a> for access, correction, deletion or other privacy requests. Depending on your location, you may also have rights to object, restrict processing, obtain a portable copy or complain to a data protection authority. You can withdraw permissions in your device settings.</p>
+<p>Where applicable, processing is based on providing features you request, your consent for optional health access, legitimate interests in support, reliability and security, or legal obligations. Tap Timer does not knowingly collect personal information from children. If you believe a child has shared personal information, please contact us.</p>
+<p>Changes to this policy appear here with a revised date. For help using the app, visit <a href="support.html">Tap Timer support</a>.</p>
+</section>
+</main>
+<footer><span>© 2026 Max Lottermoser</span><a href="https://apps.apple.com/app/id6743085630">App Store</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard licence</a></footer>
 </body>
 </html>
