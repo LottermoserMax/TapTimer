@@ -1,0 +1,11 @@
+# Tap Timer
+
+> Tap Timer by Max Lottermoser is a custom interval timer for Apple Watch and iPhone. Choose haptic patterns for countdowns, transitions and the finish. Saved routines can run on Apple Watch without an iPhone nearby.
+
+## Product
+- [Tap Timer in English](https://lottermosermax.github.io/TapTimer/app/en/): Examples, setup and frequently asked questions.
+- [App Store](https://apps.apple.com/app/id6743085630): Download and current compatibility. Stretching, yoga, Pomodoro and meditation are free. Running custom and newly imported routines requires a one-time Pro purchase.
+
+## Help
+- [Support](https://lottermosermax.github.io/TapTimer/support.html): Sync, haptics, sharing, purchases and workout recording.
+- [Privacy policy](https://lottermosermax.github.io/TapTimer/): iCloud, shared routines and Apple Health.
